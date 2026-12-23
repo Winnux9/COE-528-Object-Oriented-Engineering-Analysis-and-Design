@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="coe528Project.jnlp">
+  <information>
+    <title>coe528Project</title>
+    <vendor>Winnu</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="coe528Project.jar" size="18671" download="eager" />
+  </resources>
+  <jfx:javafx-desc  width="800" height="600" main-class="coe528project.BookstoreApp"  name="coe528Project" />
+  <update check="always"/>
+</jnlp>
